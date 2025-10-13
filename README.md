@@ -1,2 +1,20 @@
-# dotnet10-basic-csharp-programming
-Visual Studioで学ぶ C# プログラミング .NET10対応で解説するソースコードのリポジトリです。
+# このリポジトリについて
+
+「Visual Studioで学ぶ C# プログラミング .NET10対応」で紹介しているサンプルプログラム、および演習課題の解答をダウンロードすることができます。
+書籍は以下から購入いただけます。
+
+<https://zenn.dev/tsuna_can/books/dotnet10-basic-csharp-programming>
+
+## ディレクトリ構成
+
+### textディレクトリ
+
+「Visual Studioで学ぶ C# プログラミング .NET10対応」の書籍内に登場するサンプルプログラムが格納されています。
+
+### exerciseディレクトリ
+
+「Visual Studioで学ぶ C# プログラミング .NET10対応」の書籍内にある演習課題の解答例が格納されています。
+
+## ライセンス
+
+このリポジトリにあるサンプルプログラムおよび演習課題の解答例は、MITライセンスのもとで公開されています。詳しくは、LICENSEファイルをご覧ください。
