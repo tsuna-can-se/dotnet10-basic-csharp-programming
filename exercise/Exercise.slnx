@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+  <Folder Name="/04/">
+    <Project Path="04/Ex04_01/Ex04_01.csproj" />
+    <Project Path="04/Ex04_02/Ex04_02.csproj" Id="2d46b3e1-9f13-4cd3-8f9c-21b9565077bd" />
+  </Folder>
+</Solution>
