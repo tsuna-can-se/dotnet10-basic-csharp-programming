@@ -3,6 +3,19 @@
     <Project Path="04/FirstConsoleApp/FirstConsoleApp.csproj" Id="46005260-0d37-4336-8474-b9865b439cd7" />
     <Project Path="04/FirstWebApplication/FirstWebApplication.csproj" />
   </Folder>
+  <Folder Name="/05/">
+    <File Path="05/.editorconfig" />
+    <Project Path="05/BuildInTypes/BuildInTypes.csproj" />
+    <Project Path="05/CastAndTypeConvert/CastAndTypeConvert.csproj" />
+    <Project Path="05/ConvertToString/ConvertToString.csproj" />
+    <Project Path="05/DefineConstants/DefineConstants.csproj" />
+    <Project Path="05/NullableReferenceType/NullableReferenceType.csproj" />
+    <Project Path="05/NullableValueType/NullableValueType.csproj" />
+    <Project Path="05/ReadInputData/ReadInputData.csproj" />
+    <Project Path="05/ReferenceTypeAndNull/ReferenceTypeAndNull.csproj" />
+    <Project Path="05/SetAndShowVariables/SetAndShowVariables.csproj" />
+    <Project Path="05/VarKeyword/VarKeyword.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
