@@ -3,4 +3,9 @@
     <Project Path="04/Ex04_01/Ex04_01.csproj" />
     <Project Path="04/Ex04_02/Ex04_02.csproj" Id="2d46b3e1-9f13-4cd3-8f9c-21b9565077bd" />
   </Folder>
+  <Folder Name="/05/">
+    <Project Path="05/Ex05_01/Ex05_01.csproj" />
+    <Project Path="05/Ex05_02/Ex05_02.csproj" />
+    <Project Path="05/Ex05_03/Ex05_03.csproj" />
+  </Folder>
 </Solution>
