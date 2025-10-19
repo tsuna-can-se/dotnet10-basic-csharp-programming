@@ -16,6 +16,19 @@
     <Project Path="05/SetAndShowVariables/SetAndShowVariables.csproj" />
     <Project Path="05/VarKeyword/VarKeyword.csproj" />
   </Folder>
+  <Folder Name="/06/">
+    <Project Path="06/AssignmentOperator/AssignmentOperator.csproj" />
+    <Project Path="06/BinaryOperators/BinaryOperators.csproj" />
+    <Project Path="06/BooleanLogicalOperators/BooleanLogicalOperators.csproj" />
+    <Project Path="06/ComparisonOperators/ComparisonOperators.csproj" />
+    <Project Path="06/ConditionalOperator/ConditionalOperator.csproj" />
+    <Project Path="06/Debugger/Debugger.csproj" />
+    <Project Path="06/EqualityOperators/EqualityOperators.csproj" />
+    <Project Path="06/OperatorPrecedence/OperatorPrecedence.csproj" />
+    <Project Path="06/PlusOperator/PlusOperator.csproj" />
+    <Project Path="06/StatementAndVariables/StatementAndVariables.csproj" />
+    <Project Path="06/UnaryOperators/UnaryOperators.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
