@@ -29,6 +29,13 @@
     <Project Path="06/StatementAndVariables/StatementAndVariables.csproj" />
     <Project Path="06/UnaryOperators/UnaryOperators.csproj" />
   </Folder>
+  <Folder Name="/07/">
+    <Project Path="07/ArrayVariables/ArrayVariables.csproj" />
+    <Project Path="07/CollectionInitializer/CollectionInitializer.csproj" />
+    <Project Path="07/LengthAndCount/LengthAndCount.csproj" />
+    <Project Path="07/ListVariables/ListVariables.csproj" />
+    <Project Path="07/MultiDimensionalArrayAndDictionary/MultiDimensionalArrayAndDictionary.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
