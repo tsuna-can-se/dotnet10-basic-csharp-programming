@@ -49,6 +49,12 @@
     <Project Path="08/SwitchExpression/SwitchExpression.csproj" />
     <Project Path="08/WhileStatement/WhileStatement.csproj" />
   </Folder>
+  <Folder Name="/09/">
+    <Project Path="09/MethodSample/MethodSample.csproj" />
+    <Project Path="09/NamespaceSample/NamespaceSample.csproj" />
+    <Project Path="09/PropertySample/PropertySample.csproj" />
+    <Project Path="09/ShoppingSample/ShoppingSample.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
