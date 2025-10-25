@@ -55,6 +55,12 @@
     <Project Path="09/PropertySample/PropertySample.csproj" />
     <Project Path="09/ShoppingSample/ShoppingSample.csproj" />
   </Folder>
+  <Folder Name="/10/">
+    <Project Path="10/ConstructorSample/ConstructorSample.csproj" />
+    <Project Path="10/OverloadSample/OverloadSample.csproj" />
+    <Project Path="10/StaticMemberSample/StaticMemberSample.csproj" />
+    <Project Path="10/ValueAndRefArguments/ValueAndRefArguments.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
