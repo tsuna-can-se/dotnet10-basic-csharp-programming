@@ -18,4 +18,8 @@
     <Project Path="08/Ex08_04/Ex08_04.csproj" />
     <Project Path="08/Ex08_05/Ex08_05.csproj" />
   </Folder>
+  <Folder Name="/09/">
+    <Project Path="09/Ex09_01/Ex09_01.csproj" />
+    <Project Path="09/Ex09_02/Ex09_02.csproj" />
+  </Folder>
 </Solution>
