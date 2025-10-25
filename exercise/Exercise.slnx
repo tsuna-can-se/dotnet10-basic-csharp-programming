@@ -11,4 +11,11 @@
   <Folder Name="/07/">
     <Project Path="07/Ex07_01/Ex07_01.csproj" />
   </Folder>
+  <Folder Name="/08/">
+    <Project Path="08/Ex08_01/Ex08_01.csproj" />
+    <Project Path="08/Ex08_02/Ex08_02.csproj" />
+    <Project Path="08/Ex08_03/Ex08_03.csproj" />
+    <Project Path="08/Ex08_04/Ex08_04.csproj" />
+    <Project Path="08/Ex08_05/Ex08_05.csproj" />
+  </Folder>
 </Solution>
