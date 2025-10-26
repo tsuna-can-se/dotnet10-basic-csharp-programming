@@ -26,4 +26,7 @@
     <Project Path="10/Ex10_01/Ex10_01.csproj" />
     <Project Path="10/Ex10_02/Ex10_02.csproj" />
   </Folder>
+  <Folder Name="/11/">
+    <Project Path="11/Ex11_01/Ex11_01.csproj" />
+  </Folder>
 </Solution>
