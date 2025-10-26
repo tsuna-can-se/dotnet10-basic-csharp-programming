@@ -79,6 +79,20 @@
     <Project Path="13/TryFinallySample/TryFinallySample.csproj" />
     <Project Path="13/WrapExceptionSample/WrapExceptionSample.csproj" />
   </Folder>
+  <Folder Name="/14/">
+    <Project Path="14/AnonymousTypeSample/AnonymousTypeSample.csproj" />
+    <Project Path="14/DynamicTypeSample/DynamicTypeSample.csproj" />
+    <Project Path="14/EnumSample/EnumSample.csproj" />
+    <Project Path="14/ExtensionMethodSample/ExtensionMethodSample.csproj" />
+    <Project Path="14/OptionParameter/OptionParameter.csproj" />
+    <Project Path="14/ParamsSample/ParamsSample.csproj" />
+    <Project Path="14/PrimaryConstructor/PrimaryConstructor.csproj" />
+    <Project Path="14/RecordSample/RecordSample.csproj" />
+    <Project Path="14/ResourceSample/ResourceSample.csproj" />
+    <Project Path="14/StringInterpolationSample/StringInterpolationSample.csproj" />
+    <Project Path="14/TupleSample/TupleSample.csproj" />
+    <Project Path="14/XmlDocumentCommentSample/XmlDocumentCommentSample.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
