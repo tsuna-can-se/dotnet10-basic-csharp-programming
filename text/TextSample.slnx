@@ -70,6 +70,15 @@
     <Project Path="12/InterfaceSample/InterfaceSample.csproj" />
     <Project Path="12/PolymorphismSample/PolymorphismSample.csproj" />
   </Folder>
+  <Folder Name="/13/">
+    <Project Path="13/CatchExceptionSample/CatchExceptionSample.csproj" />
+    <Project Path="13/CatchMultipleExceptionSample/CatchMultipleExceptionSample.csproj" />
+    <Project Path="13/ExtendExceptionSample/ExtendExceptionSample.csproj" />
+    <Project Path="13/RethrowSample/RethrowSample.csproj" />
+    <Project Path="13/ThrowExceptionSample/ThrowExceptionSample.csproj" />
+    <Project Path="13/TryFinallySample/TryFinallySample.csproj" />
+    <Project Path="13/WrapExceptionSample/WrapExceptionSample.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
