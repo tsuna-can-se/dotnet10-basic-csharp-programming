@@ -64,6 +64,12 @@
   <Folder Name="/11/">
     <Project Path="11/StructSample/StructSample.csproj" />
   </Folder>
+  <Folder Name="/12/">
+    <Project Path="12/AbstractClassSample/AbstractClassSample.csproj" />
+    <Project Path="12/ExtendsSample/ExtendsSample.csproj" />
+    <Project Path="12/InterfaceSample/InterfaceSample.csproj" />
+    <Project Path="12/PolymorphismSample/PolymorphismSample.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
