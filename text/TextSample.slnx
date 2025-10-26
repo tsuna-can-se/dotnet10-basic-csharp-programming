@@ -61,6 +61,9 @@
     <Project Path="10/StaticMemberSample/StaticMemberSample.csproj" />
     <Project Path="10/ValueAndRefArguments/ValueAndRefArguments.csproj" />
   </Folder>
+  <Folder Name="/11/">
+    <Project Path="11/StructSample/StructSample.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
