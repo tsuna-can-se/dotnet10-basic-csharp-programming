@@ -44,4 +44,8 @@
     <Project Path="15/Ex15_01/Ex15_01.csproj" />
     <Project Path="15/Ex15_02/Ex15_02.csproj" />
   </Folder>
+  <Folder Name="/16/">
+    <Project Path="16/Ex16_01/Ex16_01.csproj" />
+    <Project Path="16/Ex16_02/Ex16_02.csproj" />
+  </Folder>
 </Solution>
