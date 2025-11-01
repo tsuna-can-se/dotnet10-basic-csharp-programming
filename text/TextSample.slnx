@@ -98,6 +98,9 @@
     <Project Path="15/LambdaExpressionsSample/LambdaExpressionsSample.csproj" />
     <Project Path="15/LinqSample/LinqSample.csproj" />
   </Folder>
+  <Folder Name="/16/">
+    <Project Path="16/BclUsage/BclUsage.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
