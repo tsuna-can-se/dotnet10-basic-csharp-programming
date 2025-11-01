@@ -101,6 +101,12 @@
   <Folder Name="/16/">
     <Project Path="16/BclUsage/BclUsage.csproj" />
   </Folder>
+  <Folder Name="/17/">
+    <Project Path="17/AsyncMain/AsyncMain.csproj" />
+    <Project Path="17/AsyncMainWithTopLevelStatement/AsyncMainWithTopLevelStatement.csproj" />
+    <Project Path="17/BasicAsyncProgrammingSample/BasicAsyncProgrammingSample.csproj" />
+    <Project Path="17/TaskSample/TaskSample.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
