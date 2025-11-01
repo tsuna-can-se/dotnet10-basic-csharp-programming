@@ -93,6 +93,11 @@
     <Project Path="14/TupleSample/TupleSample.csproj" />
     <Project Path="14/XmlDocumentCommentSample/XmlDocumentCommentSample.csproj" />
   </Folder>
+  <Folder Name="/15/">
+    <Project Path="15/DelegateSample/DelegateSample.csproj" />
+    <Project Path="15/LambdaExpressionsSample/LambdaExpressionsSample.csproj" />
+    <Project Path="15/LinqSample/LinqSample.csproj" />
+  </Folder>
   <Folder Name="/ソリューション項目/">
     <File Path=".editorconfig" />
     <File Path="Directory.Build.props" />
