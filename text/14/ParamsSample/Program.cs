@@ -22,9 +22,17 @@ ShowValuesWithSeparator("|", 4, 5, 6); // output: 4|5|6
 Console.WriteLine("----");
 
 // 配列で渡す方法
-int[] values = [7, 8, 9];
-ShowValues(values); // output: 7,8,9
+int[] arrayValue = [7, 8, 9];
+ShowValues(arrayValue); // output: 7,8,9
 Console.WriteLine("----");
+
+// リストで渡す方法
+List<int> listValue = [7, 8, 9];
+ShowValuesWithSeparator(">", listValue); // output: 7>8>9
+Console.WriteLine("----");
+
+// 推奨：ReadOnlySpanを利用する
+ShowTotal(1, 2, 3, 4, 5, 6, 7, 8, 9); // output: Total: 45
 
 static void ShowValues(params int[] values)
 {
@@ -43,9 +51,9 @@ static void ShowValues(params int[] values)
     Console.WriteLine();
 }
 
-static void ShowValuesWithSeparator(string separator, params int[] values)
+static void ShowValuesWithSeparator(string separator, params List<int> values)
 {
-    for (int i = 0; i < values.Length; i++)
+    for (int i = 0; i < values.Count; i++)
     {
         if (i == 0)
         {
@@ -58,4 +66,15 @@ static void ShowValuesWithSeparator(string separator, params int[] values)
     }
 
     Console.WriteLine();
+}
+
+static void ShowTotal(params ReadOnlySpan<int> values)
+{
+    int total = 0;
+    for (int i = 0; i < values.Length; i++)
+    {
+        total += values[i];
+    }
+
+    Console.WriteLine($"Total: {total}");
 }
