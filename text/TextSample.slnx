@@ -83,6 +83,7 @@
     <Project Path="14/AnonymousTypeSample/AnonymousTypeSample.csproj" />
     <Project Path="14/DynamicTypeSample/DynamicTypeSample.csproj" />
     <Project Path="14/EnumSample/EnumSample.csproj" />
+    <Project Path="14/ExtensionMemberSample/ExtensionMemberSample.csproj" Id="a9541a46-8490-4541-8689-694b66f5f421" />
     <Project Path="14/ExtensionMethodSample/ExtensionMethodSample.csproj" />
     <Project Path="14/OptionParameter/OptionParameter.csproj" />
     <Project Path="14/ParamsSample/ParamsSample.csproj" />
