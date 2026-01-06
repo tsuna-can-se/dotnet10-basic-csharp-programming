@@ -4,8 +4,8 @@ namespace ExtensionMethodSample;
 
 public static class DecimalExtensions
 {
-    public static string ToJPNYen(this decimal value)
+    public static string ToJPNYen(this decimal decimalValue)
     {
-        return value.ToString("C", new CultureInfo("ja-JP"));
+        return decimalValue.ToString("C", new CultureInfo("ja-JP"));
     }
 }
