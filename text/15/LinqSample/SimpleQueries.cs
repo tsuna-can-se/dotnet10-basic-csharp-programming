@@ -57,9 +57,17 @@ public static class SimpleQueries
     {
         Console.WriteLine("===最初の項目の取得（要素なし）===");
         List<string> classes = [];
-        // string first = classes.First(); // InvalidOperationException
-        string? firstOrDefault = classes.FirstOrDefault(); // null
+        try
+        {
+            string first = classes.First(); // InvalidOperationException
+            Console.WriteLine(first);
+        }
+        catch (InvalidOperationException)
+        {
+            Console.WriteLine("InvalidOperationExceptionが発生しました。");
+        }
 
+        string? firstOrDefault = classes.FirstOrDefault(); // null
         Console.WriteLine(firstOrDefault);
     }
 
@@ -78,9 +86,17 @@ public static class SimpleQueries
     {
         Console.WriteLine("===単一項目の取得（要素なし）===");
         List<string> classes = [];
-        // string single = classes.Single(); // InvalidOperationException
-        string? singleOrDefault = classes.SingleOrDefault(); // null
+        try
+        {
+            string single = classes.Single(); // InvalidOperationException
+            Console.WriteLine(single);
+        }
+        catch (InvalidOperationException)
+        {
+            Console.WriteLine("InvalidOperationExceptionが発生しました。");
+        }
 
+        string? singleOrDefault = classes.SingleOrDefault(); // null
         Console.WriteLine(singleOrDefault);
     }
 
@@ -99,9 +115,17 @@ public static class SimpleQueries
     {
         Console.WriteLine("===条件に合う最初の項目の取得（該当なし）===");
         List<string> fruits = ["apple", "banana", "orange", "berry"];
-        // string first = fruits.First(x => x.StartsWith("c")); // InvalidOperationException
-        string? firstOrDefault = fruits.FirstOrDefault(x => x.StartsWith("c")); // null
+        try
+        {
+            string first = fruits.First(x => x.StartsWith("c")); // InvalidOperationException
+            Console.WriteLine(first);
+        }
+        catch (InvalidOperationException)
+        {
+            Console.WriteLine("InvalidOperationExceptionが発生しました。");
+        }
 
+        string? firstOrDefault = fruits.FirstOrDefault(x => x.StartsWith("c")); // null
         Console.WriteLine(firstOrDefault);
     }
 
