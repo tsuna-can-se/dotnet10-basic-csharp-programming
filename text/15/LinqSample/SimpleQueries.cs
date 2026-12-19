@@ -84,20 +84,25 @@ public static class SimpleQueries
         Console.WriteLine(singleOrDefault);
     }
 
-    public static void Find()
+    public static void FirstAndFirstOrDefaultWithCondition()
     {
-        Console.WriteLine("===Find===");
+        Console.WriteLine("===条件に合う最初の項目の取得（該当あり）===");
         List<string> fruits = ["apple", "banana", "orange", "berry"];
-        string? fruit = fruits.Find(x => x.StartsWith("b")); // banana
-        Console.WriteLine(fruit);
+        string first = fruits.First(x => x.StartsWith("b")); // banana
+        string? firstOrDefault = fruits.FirstOrDefault(x => x.StartsWith("b")); // banana
+
+        Console.WriteLine(first);
+        Console.WriteLine(firstOrDefault);
     }
 
-    public static void NotFind()
+    public static void FirstAndFirstOrDefaultWithCondition2()
     {
-        Console.WriteLine("===NotFind===");
+        Console.WriteLine("===条件に合う最初の項目の取得（該当なし）===");
         List<string> fruits = ["apple", "banana", "orange", "berry"];
-        string? fruit = fruits.Find(x => x.StartsWith("c")); // null
-        Console.WriteLine(fruit);
+        // string first = fruits.First(x => x.StartsWith("c")); // InvalidOperationException
+        string? firstOrDefault = fruits.FirstOrDefault(x => x.StartsWith("c")); // null
+
+        Console.WriteLine(firstOrDefault);
     }
 
     public static void Count()
