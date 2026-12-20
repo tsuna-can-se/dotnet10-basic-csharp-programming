@@ -46,4 +46,16 @@ public static class StandardQueries
             .Average(product => product.Price);
         Console.WriteLine(foodPriceAverage);
     }
+
+    public static void Sample4()
+    {
+        Console.WriteLine("===検索と変換===");
+        var foodLabels = products
+            .Where(product => product.CategoryId == Category.Food)
+            .Select(product => new ProductLabel(product.Name, product.Price - 50));
+        foreach (var label in foodLabels)
+        {
+            Console.WriteLine(label);
+        }
+    }
 }
