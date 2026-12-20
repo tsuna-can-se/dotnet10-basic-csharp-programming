@@ -22,3 +22,4 @@ SimpleQueries.OrderBy2();
 StandardQueries.Sample1();
 StandardQueries.Sample2();
 StandardQueries.Sample3();
+StandardQueries.Sample4();
