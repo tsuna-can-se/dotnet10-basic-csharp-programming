@@ -30,8 +30,8 @@ public static class StandardQueries
         Console.WriteLine("===検索と並び替え===");
         var orderedProducts = products
             .Where(product => product.Price <= 2400)
-            .OrderBy(product => product.Price)
-            .OrderBy(product => product.CategoryId);
+            .OrderBy(product => product.CategoryId)
+            .ThenBy(product => product.Price);
         foreach (var product in orderedProducts)
         {
             Console.WriteLine(product);
