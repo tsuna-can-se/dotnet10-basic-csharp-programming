@@ -18,6 +18,7 @@ SimpleQueries.Select1();
 SimpleQueries.Select2();
 SimpleQueries.OrderBy1();
 SimpleQueries.OrderBy2();
+SimpleQueries.ThenBy();
 
 StandardQueries.Sample1();
 StandardQueries.Sample2();

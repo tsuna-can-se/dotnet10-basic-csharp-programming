@@ -235,4 +235,31 @@ public static class SimpleQueries
             Console.WriteLine("　" + point);
         }
     }
+
+    public static void ThenBy()
+    {
+        Console.WriteLine("===Point リストの並べ替え（ThenBy）===");
+        List<Point> points =
+        [
+            new Point(2,5),
+            new Point(-1,-2),
+            new Point(2,-4),
+            new Point(-1,3),
+        ];
+        var ascByXAndY = points
+            .OrderBy(point => point.X)
+            .ThenBy(point => point.Y); // { X = -1, Y = -2 }, { X = -1, Y = 3 }, { X = 2, Y = -4 }, { X = 2, Y = 5 }
+        var ascByXDescByY = points
+            .OrderBy(point => point.X)
+            .ThenByDescending(point => point.Y); // { X = -1, Y = 3 }, { X = -1, Y = -2 }, { X = 2, Y = 5 }, { X = 2, Y = -4 }
+        foreach (var point in ascByXAndY)
+        {
+            Console.WriteLine("　" + point);
+        }
+
+        foreach (var point in ascByXDescByY)
+        {
+            Console.WriteLine("　" + point);
+        }
+    }
 }
